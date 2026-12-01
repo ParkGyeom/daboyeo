@@ -1,0 +1,174 @@
+{
+ "version": "v4",
+ "file": "detector_v4.onnx",
+ "classes": [
+  "pothole",
+  "crack",
+  "guardrail",
+  "sign"
+ ],
+ "input_size": 640,
+ "input": "1x3xHxW float32 RGB 0~1 (letterbox, OnnxDetector 가 처리)",
+ "recommended_conf": 0.25,
+ "nms_iou": 0.45,
+ "base_model": "yolo11s.pt",
+ "data_parts": [
+  "krid",
+  "rdd2022",
+  "road_v3"
+ ],
+ "train_counts": {
+  "test": {
+   "crack": 5626,
+   "guardrail": 1553,
+   "images": 5214,
+   "pothole": 1090,
+   "sign": 3312
+  },
+  "train": {
+   "crack": 47072,
+   "guardrail": 14059,
+   "images": 36074,
+   "pothole": 8930,
+   "sign": 33390
+  },
+  "val": {
+   "crack": 5712,
+   "guardrail": 1827,
+   "images": 5612,
+   "pothole": 1129,
+   "sign": 4365
+  }
+ },
+ "epochs_trained": 40,
+ "metrics": {
+  "val": {
+   "pothole": {
+    "P": 0.662,
+    "R": 0.437,
+    "mAP50": 0.516,
+    "mAP50_95": 0.258
+   },
+   "crack": {
+    "P": 0.643,
+    "R": 0.476,
+    "mAP50": 0.542,
+    "mAP50_95": 0.287
+   },
+   "guardrail": {
+    "P": 0.787,
+    "R": 0.748,
+    "mAP50": 0.806,
+    "mAP50_95": 0.635
+   },
+   "sign": {
+    "P": 0.772,
+    "R": 0.763,
+    "mAP50": 0.808,
+    "mAP50_95": 0.608
+   },
+   "all": {
+    "P": 0.716,
+    "R": 0.606,
+    "mAP50": 0.668,
+    "mAP50_95": 0.447
+   }
+  },
+  "test": {
+   "pothole": {
+    "P": 0.646,
+    "R": 0.429,
+    "mAP50": 0.517,
+    "mAP50_95": 0.248
+   },
+   "crack": {
+    "P": 0.641,
+    "R": 0.479,
+    "mAP50": 0.546,
+    "mAP50_95": 0.289
+   },
+   "guardrail": {
+    "P": 0.797,
+    "R": 0.744,
+    "mAP50": 0.805,
+    "mAP50_95": 0.639
+   },
+   "sign": {
+    "P": 0.782,
+    "R": 0.771,
+    "mAP50": 0.814,
+    "mAP50_95": 0.611
+   },
+   "all": {
+    "P": 0.717,
+    "R": 0.606,
+    "mAP50": 0.671,
+    "mAP50_95": 0.447
+   }
+  }
+ },
+ "eval_by_source": {
+  "rdd2022_test": {
+   "images": 3526,
+   "v4": {
+    "all": 0.546,
+    "pothole": 0.474,
+    "pothole_R": 0.417,
+    "crack": 0.618,
+    "crack_R": 0.566
+   },
+   "v3": {
+    "all": 0.503,
+    "pothole": 0.425,
+    "pothole_R": 0.395,
+    "crack": 0.582,
+    "crack_R": 0.564
+   }
+  },
+  "road179_test": {
+   "images": 523,
+   "v4": {
+    "all": 0.441,
+    "pothole": 0.578,
+    "pothole_R": 0.553,
+    "crack": 0.304,
+    "crack_R": 0.304
+   },
+   "v3": {
+    "all": 0.386,
+    "pothole": 0.507,
+    "pothole_R": 0.498,
+    "crack": 0.265,
+    "crack_R": 0.242
+   }
+  },
+  "krid_test": {
+   "images": 1165,
+   "v4": {
+    "all": 0.81,
+    "guardrail": 0.805,
+    "guardrail_R": 0.725,
+    "sign": 0.814,
+    "sign_R": 0.742
+   },
+   "v3": {
+    "all": 0.709,
+    "guardrail": 0.716,
+    "guardrail_R": 0.618,
+    "sign": 0.703,
+    "sign_R": 0.626
+   }
+  }
+ },
+ "crack_rule": "v3",
+ "onnx_parity": {
+  "images": 10,
+  "ultralytics_boxes": 67,
+  "matched": 67
+ },
+ "colab_cpu_speed": {
+  "1thread_ms": 245.4,
+  "2thread_ms": 130.6
+ },
+ "created": "2026-11-18T10:03:35"
+}

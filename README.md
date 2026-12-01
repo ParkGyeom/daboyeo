@@ -12,7 +12,7 @@
 [![ONNX](https://img.shields.io/badge/ONNX_Runtime-YOLO-005CED?logo=onnx&logoColor=white)](#탐지-모델)
 [![uv](https://img.shields.io/badge/uv-workspace-DE5FE9?logo=astral&logoColor=white)](#빠른-시작)
 
-🏆 2026 세종대학교 컴퓨터공학과 학술제 **우수상** (컴퓨터비전 트랙, 2026-11-30 발표)
+🏆 2026 세종대학교 컴퓨터공학과 학술제 **우수상** (컴퓨터비전 트랙)
 
 [PRD](PRD.md) · [실행 계획](docs/plan.md) · [협업 규칙](CONTRIBUTING.md) · [탐지 모델 사용법](docs/ai-handoff.md)
 
